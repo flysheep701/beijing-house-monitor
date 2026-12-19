@@ -162,29 +162,9 @@
   {
     "name": "select_city",
     "value": "110000",
-    "domain": ".ke.com",
-    "path": "/",
-    "expires": 1797576591.085523,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
-    "name": "select_city",
-    "value": "110000",
     "domain": ".lianjia.com",
     "path": "/",
     "expires": 1797660041.611429,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
-    "name": "lianjia_ssid",
-    "value": "6f845944-ca7b-40c0-8608-15ed08c2f3ad",
-    "domain": ".lianjia.com",
-    "path": "/",
-    "expires": 1797575639.534271,
     "httpOnly": false,
     "secure": false,
     "sameSite": "Lax"
@@ -230,36 +210,6 @@
     "sameSite": "Lax"
   },
   {
-    "name": "_qzjb",
-    "value": "1.1797573644891.2.0.0.0",
-    "domain": "bj.lianjia.com",
-    "path": "/",
-    "expires": 1797575457,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
-    "name": "_qzjto",
-    "value": "2.1.0",
-    "domain": "bj.lianjia.com",
-    "path": "/",
-    "expires": 1797609600,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
-    "name": "_jzqb",
-    "value": "1.2.10.1797573644.1",
-    "domain": ".lianjia.com",
-    "path": "/",
-    "expires": 1797575458,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
     "name": "Hm_lpvt_46bf127ac9b856df503ec2dbf942b67e",
     "value": "1797573658",
     "domain": ".lianjia.com",
@@ -280,16 +230,6 @@
     "sameSite": "Lax"
   },
   {
-    "name": "lianjia_ssid",
-    "value": "651e5331-152c-48f4-8c3f-27e4d5e2b99c",
-    "domain": ".ke.com",
-    "path": "/",
-    "expires": 1797575656.27412,
-    "httpOnly": false,
-    "secure": false,
-    "sameSite": "Lax"
-  },
-  {
     "name": "ab_bid",
     "value": "105511d781d54eaae8cfc2dd0b76642773c8",
     "domain": ".miao.baidu.com",
@@ -300,13 +240,23 @@
     "sameSite": "None"
   },
   {
-    "name": "ab_sr",
-    "value": "1.0.1_MDY5NDJmOWVkZjZhMDJhYWNiMmU5OTBiYTc0NTA4NWU3MTAxNmFmY2YxYWUzZTE2Y2IyM2RjYjI1MTMwYjE5N2VlZTFhY2EzYTFlMzAxZWQ4YjRkZGIxOTgxZjEwMzlhNDlhYjFlODY0NWUzNWI4MzMwYTRjMmQ2MDczZmFlNmY1MzI3MmMxZmI2ZWU3YzYzNmE1ZjgxMzAzYTcyMjVkZA==",
-    "domain": ".baidu.com",
+    "name": "lianjia_ssid",
+    "value": "f94ade18-4a94-45a2-aede-44ac27858586",
+    "domain": ".lianjia.com",
     "path": "/",
-    "expires": 1797581034.864315,
-    "httpOnly": true,
-    "secure": true,
-    "sameSite": "None"
+    "expires": 1797661402.621299,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lianjia_ssid",
+    "value": "ab713244-8df5-4969-ad49-116e023d4d8c",
+    "domain": ".ke.com",
+    "path": "/",
+    "expires": 1797661416.044134,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
   }
 ]
